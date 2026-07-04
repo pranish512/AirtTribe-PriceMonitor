@@ -1,0 +1,27 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Django
+db.sqlite3
+*.log
+/staticfiles/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
